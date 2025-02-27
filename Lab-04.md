@@ -9,7 +9,7 @@ In this lab our main objective is figuring out x and y positions for an object i
 ![image](https://github.com/user-attachments/assets/395fafac-17c4-4b93-a715-9e1db8142e5e)
 ![image](https://github.com/user-attachments/assets/fb025387-bb86-426a-8ae0-f9c44c6168e4)
 
-After plotting the positions we changed the starting angle by making a loop to run through different values of theta, and found that our range changes as our angle changes meaning the range is dependent on the initial angle. 
+After plotting the positions we changed the starting angle by making a loop to run through different values of theta, and found that our range changes as our angle changes meaning the range is dependent on the initial angle. With a larger angle it seems that we get a steeper trajectory.
 ![image](https://github.com/user-attachments/assets/efc6aa2f-1e98-4e27-8110-60b5ed6405cc)
 When it comes to the range for with air resistance and without air resistance it seems as though the  position values for without air resistance are much bigger compared to with air resistance, along with the fact that the angle makes the graph vary way more than when it had air resistance. The graphs now without air resistance seem to be steeper, and through this we can see how much air resistance affects an objects position. With air resistance or range gets reduced and a trajectory is way different than what it would be without air resistance. The angle of which we launch also can be seen to have great effect on an object's range and how high it will end up going.
 ![image](https://github.com/user-attachments/assets/0ecd395a-eb1f-41b1-bffc-c322b19bf833)
